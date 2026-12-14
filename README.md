@@ -1095,7 +1095,7 @@ Until a license is added, assume that the project is not licensed for reuse, mod
 
 **Aishwarya H.**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/aishwaryahariharan0/Policy-Mind
 
 ---
 
